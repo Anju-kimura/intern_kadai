@@ -268,7 +268,7 @@ class Controller_Clothes extends Controller_Base
         return $periods;
     }
 
-    // DBの値を、画面に出す形に整える（一覧・詳細・Step 8のJSONで使い回す）
+    // DBの値を、画面に出す形に整える（一覧・詳細・一覧APIのJSONで使い回す）
     private function present(array $row, array $seasons = array())
     {
         $categories    = \Config::get('closet.categories');
