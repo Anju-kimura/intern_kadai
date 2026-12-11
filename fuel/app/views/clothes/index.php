@@ -84,5 +84,7 @@
     <?php echo \Html::anchor('clothes/create', '＋', array('class' => 'fab', 'aria-label' => '衣類を追加')); ?>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/knockout@3.5.1/build/output/knockout-latest.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/knockout@3.5.1/build/output/knockout-latest.js"
+        integrity="sha384-VdFvmZuSjtiHvlbElVyr7sn90u3l0vjXzagUiVrpbDWUCOEfA0NqWukQVRtjfnnr"
+        crossorigin="anonymous"></script>
 <?php echo \Asset::js('clothes_list.js'); ?>
